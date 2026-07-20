@@ -1,0 +1,87 @@
+# CMake / out-of-tree builds
+/build/
+/out/
+/cmake-build-*/
+/CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Visual Studio / MSVC
+**/.vs/
+**/x64/
+**/Win32/
+**/Debug/
+**/Release/
+**/ipch/
+*.obj
+*.o
+*.pdb
+*.iobj
+*.ipdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.exe
+*.tlog
+*.log
+*.recipe
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.aps
+*.ncb
+*.opensdf
+*.opendb
+*.idb
+*.ipch
+*.pch
+*.lastbuildstate
+*.FileListAbsolute.txt
+*.Build.CppClean.log
+vcpkg_installed/
+vcpkg.applocal.log
+
+# Generated G-tables (regenerate with CLI; ~32 MiB each)
+gtable_x.bin
+gtable_y.bin
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Misc local noise
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Legacy Visual Studio prototype (superseded by CMake library + CLI)
+/Gtables/
